@@ -1,0 +1,26 @@
+/* Estilos personalizados para Benito's Pizza */
+
+/* Botón de filtro activo */
+.filter-btn.active-filter {
+  background-color: #dc2626; /* bg-red-600 */
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.4);
+}
+
+/* Scrollbar personalizado para la barra del carrito */
+#cart-items-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+#cart-items-container::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+#cart-items-container::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+
+#cart-items-container::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}

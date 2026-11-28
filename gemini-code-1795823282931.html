@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benito's Pizza Cuenca | Pizzas Artesanales & Alitas</title>
+  <!-- Tailwind CSS via CDN para estilos modernos -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Iconos de FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans min-h-screen flex flex-col">
+
+  <!-- ENCABEZADO / NAVBAR -->
+  <header class="sticky top-0 z-40 bg-gray-900/95 backdrop-blur-md border-b border-red-900/40 shadow-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center text-white font-extrabold text-2xl shadow-lg shadow-red-600/40 group-hover:scale-105 transition-transform">
+          B
+        </div>
+        <div>
+          <span class="text-2xl font-black tracking-wider text-white block leading-tight">BENITO'S</span>
+          <span class="text-xs font-semibold text-yellow-500 tracking-widest uppercase block">Pizza & Alitas • Cuenca</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-8 font-medium">
+        <a href="#inicio" class="hover:text-yellow-400 transition-colors">Inicio</a>
+        <a href="#menu" class="hover:text-yellow-400 transition-colors">Menú</a>
+        <a href="#nosotros" class="hover:text-yellow-400 transition-colors">Nosotros</a>
+        <a href="#contacto" class="hover:text-yellow-400 transition-colors">Contacto</a>
+      </nav>
+
+      <button id="btn-open-cart" class="relative bg-red-600 hover:bg-red-700 text-white px-5 py-2.5 rounded-full font-bold flex items-center gap-2 shadow-lg shadow-red-600/30 transition-all hover:scale-105">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Mi Pedido</span>
+        <span id="cart-badge" class="bg-yellow-400 text-gray-950 text-xs font-extrabold rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="inicio" class="relative bg-gradient-to-br from-gray-950 via-gray-900 to-red-950 py-16 md:py-24 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6 text-center md:text-left">
+        <div class="inline-flex items-center gap-2 bg-yellow-500/10 border border-yellow-500/30 px-3 py-1.5 rounded-full text-yellow-400 text-sm font-semibold">
+          <i class="fa-solid fa-star text-yellow-400"></i>
+          <span>4,7 Estrellas en Google Maps (31 reseñas)</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">
+          Pizzas Artesanales & <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-yellow-400">Alitas Crujientes</span>
+        </h1>
+        <p class="text-gray-300 text-lg leading-relaxed">
+          Disfruta el auténtico sabor en Cuenca. Masa fresca elaborada a diario, ingredientes seleccionados y el toque crujiente perfecto en nuestras alitas y papas.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2 text-xs font-semibold text-gray-300">
+          <span class="bg-gray-800 border border-gray-700 px-3 py-1.5 rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-utensils text-red-500"></i> Consumo en lugar</span>
+          <span class="bg-gray-800 border border-gray-700 px-3 py-1.5 rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-bag-shopping text-yellow-500"></i> Para llevar</span>
+          <span class="bg-gray-800 border border-gray-700 px-3 py-1.5 rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-truck-fast text-green-500"></i> Entrega sin contacto</span>
+        </div>
+
+        <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+          <a href="#menu" class="bg-red-600 hover:bg-red-700 text-white text-center font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-red-600/40 transition-all hover:scale-105">
+            Ver Menú y Pedir
+          </a>
+          <a href="tel:0962686864" class="border border-gray-700 hover:bg-gray-800 text-white text-center font-bold px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all">
+            <i class="fa-solid fa-phone text-green-400"></i> 096 268 6864
+          </a>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="relative rounded-3xl overflow-hidden border-4 border-gray-800 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80" alt="Pizza artesanal Benito's" class="w-full h-[400px] object-cover" />
+          <div class="absolute bottom-4 left-4 right-4 bg-gray-950/90 backdrop-blur-md p-4 rounded-2xl border border-gray-800 flex items-center justify-between">
+            <div>
+              <p class="text-xs text-gray-400 font-semibold">PRECIO PROMEDIO</p>
+              <p class="text-lg font-bold text-yellow-400">$5 – $15 por persona</p>
+            </div>
+            <span class="bg-green-500/20 text-green-400 text-xs font-bold px-3 py-1 rounded-full border border-green-500/30">Abierto hasta las 10 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ SECTION -->
+  <section id="menu" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3">NUESTRO MENÚ</h2>
+      <p class="text-gray-400">Escoge tus favoritos, agrégalos al carrito y haz tu pedido directo a nuestro WhatsApp.</p>
+    </div>
+
+    <!-- Buscador y Filtros -->
+    <div class="flex flex-col md:flex-row gap-4 items-center justify-between mb-8">
+      <div class="flex flex-wrap gap-2 w-full md:w-auto justify-center" id="filter-buttons">
+        <button data-category="todos" class="filter-btn active-filter px-5 py-2 rounded-full font-bold text-sm transition-all">Todos</button>
+        <button data-category="pizzas" class="filter-btn bg-gray-800 hover:bg-gray-700 text-gray-300 px-5 py-2 rounded-full font-bold text-sm transition-all">🍕 Pizzas</button>
+        <button data-category="alitas" class="filter-btn bg-gray-800 hover:bg-gray-700 text-gray-300 px-5 py-2 rounded-full font-bold text-sm transition-all">🍗 Alitas & Papas</button>
+        <button data-category="bebidas" class="filter-btn bg-gray-800 hover:bg-gray-700 text-gray-300 px-5 py-2 rounded-full font-bold text-sm transition-all">🥤 Bebidas</button>
+      </div>
+
+      <div class="relative w-full md:w-72">
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-gray-400"></i>
+        <input type="text" id="search-input" placeholder="Buscar plato..." class="w-full bg-gray-900 border border-gray-800 text-white rounded-full pl-10 pr-4 py-2 text-sm focus:outline-none focus:border-red-500 transition-colors" />
+      </div>
+    </div>
+
+    <!-- Grid del Menú -->
+    <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Se puebla con JS -->
+    </div>
+  </section>
+
+  <!-- INFO & NOSOTROS -->
+  <section id="nosotros" class="bg-gray-900 border-t border-b border-gray-800 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-950 p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+        <div class="w-14 h-14 bg-red-600/20 text-red-500 rounded-full flex items-center justify-center text-2xl mb-4">
+          <i class="fa-solid fa-person-shelter"></i>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">Empresa Local</h3>
+        <p class="text-gray-400 text-sm">Se identifica con orgullo como negocio liderado por una mujer empresaria en la ciudad de Cuenca.</p>
+      </div>
+
+      <div class="bg-gray-950 p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+        <div class="w-14 h-14 bg-yellow-500/20 text-yellow-500 rounded-full flex items-center justify-center text-2xl mb-4">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">Horario de Atención</h3>
+        <p class="text-gray-400 text-sm">Abierto todos los días de la semana.<br/><strong class="text-white">Cierra a las 10:00 p.m.</strong></p>
+      </div>
+
+      <div class="bg-gray-950 p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+        <div class="w-14 h-14 bg-green-500/20 text-green-500 rounded-full flex items-center justify-center text-2xl mb-4">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">Ubicación Exacta</h3>
+        <p class="text-gray-400 text-sm">Los Álamos 3-43, 010215 Cuenca, Ecuador.<br/><span class="text-xs text-gray-500">Código Plus: 4X4F+WX Cuenca</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer id="contacto" class="bg-gray-950 border-t border-gray-900 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-lg font-bold text-white">Benito's Pizza Cuenca</p>
+        <p class="text-xs text-gray-500">© 2026 Benito's Pizza. Todos los derechos reservados.</p>
+      </div>
+      <div class="flex gap-4 text-gray-400">
+        <a href="tel:0962686864" class="hover:text-white transition-colors"><i class="fa-solid fa-phone"></i> 096 268 6864</a>
+        <a href="https://business.google.com/benitos" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors"><i class="fa-brands fa-google"></i> Google Business</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR / MODAL -->
+  <div id="cart-modal" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex justify-end hidden">
+    <div class="bg-gray-900 w-full max-w-md h-full flex flex-col border-l border-gray-800 shadow-2xl">
+      <!-- Cart Header -->
+      <div class="p-4 border-b border-gray-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-bag-shopping text-red-500 text-xl"></i>
+          <h3 class="font-bold text-lg text-white">Tu Pedido</h3>
+        </div>
+        <button id="btn-close-cart" class="text-gray-400 hover:text-white p-2 text-xl">&times;</button>
+      </div>
+
+      <!-- Cart Items Container -->
+      <div id="cart-items-container" class="flex-grow overflow-y-auto p-4 space-y-4">
+        <!-- Generado dinámicamente -->
+      </div>
+
+      <!-- Cart Footer -->
+      <div class="p-4 border-t border-gray-800 bg-gray-950 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-gray-400 mb-1">Método de entrega:</label>
+          <select id="delivery-option" class="w-full bg-gray-900 border border-gray-800 text-white rounded-lg p-2 text-sm focus:outline-none">
+            <span class="math inline">\(0.00)</option>
+            <option value="envio">Entrega a Domicilio (+\)2.00)</option>
+            <option value="mesa">Consumo en el Local</option>
+          </select>
+        </div>
+
+        <div class="space-y-1 text-sm border-t border-gray-900 pt-2">
+          <div class="flex justify-between text-gray-400">
+            <span>Subtotal:</span>
+            <span id="cart-subtotal">$0.00</span>
+          </div>
+          <div class="flex justify-between text-gray-400">
+            <span>Envío:</span>
+            <span id="cart-shipping">$0.00</span>
+          </div>
+          <div class="flex justify-between text-lg font-bold text-white pt-1 border-t border-gray-800">
+            <span>Total:</span>
+            <span id="cart-total" class="text-yellow-400">$0.00</span>
+          </div>
+        </div>
+
+        <button id="btn-checkout" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-green-600/30 transition-all">
+          <i class="fa-brands fa-whatsapp text-xl"></i> Enviar Pedido por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
